@@ -1,0 +1,48 @@
+/* font-family: "Raleway", sans-serif;
+font-family: "Roboto", sans-serif; */
+body {
+  /* text-align: center; */
+  background-color: #bdc9bd;
+  /* цвет фона страницы Светло-зеленый */
+}
+
+/* p {
+  text-align: center;
+  color: #9b8686;
+  background-color: aqua;
+  width: 50%;
+} */
+
+/* h1 {
+     color: #115bca;
+ } */
+
+a {
+  /* color: #f00; */
+}
+
+button {
+  /* padding: 10px 20px;
+     cursor: pointer;
+     background-color: #e3e6eb;
+     color: #efefeb05; */
+}
+.rectangle {
+  width: 400px;
+  /* Ширина*/
+  height: 100px;
+  /* Высота*/
+  background-color: #3498db;
+  /* Цвет фона */
+  border: 2px solid #0a0e10;
+  /* Необязательно: синяя рамка */
+  /* margin-top: 220px; */
+  /* Необязательно: отступ для красоты */
+  /* margin-left: 50px; */
+  /* padding: 10px;*/
+  padding-left: 250px;
+  padding-top: 250px;
+}
+.text-one {
+  font-size: 22px;
+}
