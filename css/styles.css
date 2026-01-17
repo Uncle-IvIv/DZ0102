@@ -28,21 +28,35 @@ button {
      color: #efefeb05; */
 }
 .rectangle {
-  width: 400px;
-  /* Ширина*/
-  height: 100px;
-  /* Высота*/
+  width: 900px;
+  height: 600px;
   background-color: #3498db;
-  /* Цвет фона */
-  border: 2px solid #0a0e10;
-  /* Необязательно: синяя рамка */
-  /* margin-top: 220px; */
-  /* Необязательно: отступ для красоты */
-  /* margin-left: 50px; */
-  /* padding: 10px;*/
-  padding-left: 250px;
-  padding-top: 250px;
+  border: 8px solid #0a0e10;
+  margin-top: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  /* margin-right: 250px; */
+  /* margin-bottom: 250px; */
+
+  padding: 100px 150px 200px 150px;
 }
 .text-one {
-  font-size: 22px;
+  font-size: 142px;
+  color: #25e655;
+  margin-left: 150px;
+  margin-top: 100px;
+}
+.rectangle-two {
+  width: 1000px;
+  height: 500px;
+  border: 12px solid #0a0e10;
+  background-color: aquamarine;
+  margin-top: 200px;
+  margin-left: 500px;
+}
+.text-two {
+  font-size: 160px;
+  color: #ec0a0a;
+  margin-left: 300px;
+  margin-right: auto;
 }
